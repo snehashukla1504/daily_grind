@@ -1,0 +1,54 @@
+
+/* ==============================
+   THE DAILY GRIND CAFÉ
+   Global Design System
+================================ */
+
+:root {
+    --dark-brown: #382820;
+    --coffee-brown: #815C43;
+    --warm-beige: #D5B994;
+    --cream: #F3EBDD;
+    --muted-brown: #9B7653;
+    --white: #FFFFFF;
+
+    --heading-font: Georgia, serif;
+    --body-font: Arial, sans-serif;
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--cream);
+    color: var(--dark-brown);
+    font-family: var(--body-font);
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: var(--heading-font);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
