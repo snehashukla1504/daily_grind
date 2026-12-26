@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f4eddb">
+    <title>Book a Table | The Daily Grind Café</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+</head>
+<body>
+    <header class="site-header menu-header">
+        <a class="brand" href="index.html" aria-label="The Daily Grind Café home">
+            <svg class="brand-sun" viewBox="0 0 40 40" aria-hidden="true">
+                <g class="sun-rays" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                    <path d="M20 2.5v4M20 33.5v4M2.5 20h4M33.5 20h4M7.6 7.6l2.8 2.8m19.2 19.2 2.8 2.8m0-25-2.8 2.8m-19.2 19.2-2.8 2.8"/>
+                </g>
+                <circle cx="20" cy="20" r="11.5" fill="currentColor"/>
+                <path d="M15.7 19.1v.2m8.6-.2v.2m-8.1 4.2c2.2 2.3 4.9 2.3 7.1 0" fill="none" stroke="#553a2d" stroke-linecap="round" stroke-width="1.7"/>
+            </svg>
+            <span>The Daily Grind <span class="brand-cafe">Café</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
+            <span></span>
+            <span></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+            <a href="index.html#about">
+                <svg class="bean-shape" viewBox="0 0 180 64" aria-hidden="true"><path class="bean-outline" d="M9 32C10 13 39 5 74 6c37 1 77 8 94 21 10 7 0 18-17 24-24 10-62 8-92 4C28 51 7 43 9 32Z"/><path class="bean-groove" d="M87 8C64 20 99 24 76 35 57 45 86 48 67 56"/></svg>
+                <span>About Us</span>
+            </a>
+            <a href="index.html#drinks">
+                <svg class="bean-shape" viewBox="0 0 180 64" aria-hidden="true"><path class="bean-outline" d="M9 32C10 13 39 5 74 6c37 1 77 8 94 21 10 7 0 18-17 24-24 10-62 8-92 4C28 51 7 43 9 32Z"/><path class="bean-groove" d="M87 8C64 20 99 24 76 35 57 45 86 48 67 56"/></svg>
+                <span>Best Drinks</span>
+            </a>
+            <a href="menu.html">
+                <svg class="bean-shape" viewBox="0 0 180 64" aria-hidden="true"><path class="bean-outline" d="M9 32C10 13 39 5 74 6c37 1 77 8 94 21 10 7 0 18-17 24-24 10-62 8-92 4C28 51 7 43 9 32Z"/><path class="bean-groove" d="M87 8C64 20 99 24 76 35 57 45 86 48 67 56"/></svg>
+                <span>Menu</span>
+            </a>
+            <a href="index.html#team">
+                <svg class="bean-shape" viewBox="0 0 180 64" aria-hidden="true"><path class="bean-outline" d="M9 32C10 13 39 5 74 6c37 1 77 8 94 21 10 7 0 18-17 24-24 10-62 8-92 4C28 51 7 43 9 32Z"/><path class="bean-groove" d="M87 8C64 20 99 24 76 35 57 45 86 48 67 56"/></svg>
+                <span>Our Team</span>
+            </a>
+            <a href="index.html#contact">
+                <svg class="bean-shape" viewBox="0 0 180 64" aria-hidden="true"><path class="bean-outline" d="M9 32C10 13 39 5 74 6c37 1 77 8 94 21 10 7 0 18-17 24-24 10-62 8-92 4C28 51 7 43 9 32Z"/><path class="bean-groove" d="M87 8C64 20 99 24 76 35 57 45 86 48 67 56"/></svg>
+                <span>Contact</span>
+            </a>
+        </nav>
+    </header>
+
+    <main class="reservation-page paper-section">
+        <div class="reservation-page-intro">
+            <p class="eyebrow">A little spot saved for you</p>
+            <h1>Let's make a date.</h1>
+            <p>Tell us when you'd like to stop by. This is a front-end preview and does not send a reservation request.</p>
+        </div>
+        <form class="reservation-form" id="reservation-form">
+            <div class="reservation-fields">
+                <label class="form-field" for="guest-name">
+                    Your name
+                    <input id="guest-name" name="name" type="text" autocomplete="name" required>
+                </label>
+                <label class="form-field" for="guest-email">
+                    Email address
+                    <input id="guest-email" name="email" type="email" autocomplete="email" required>
+                </label>
+                <label class="form-field" for="visit-date">
+                    The day
+                    <input id="visit-date" name="date" type="date" required>
+                </label>
+                <label class="form-field" for="visit-time">
+                    Around what time?
+                    <select id="visit-time" name="time" required>
+                        <option value="">Choose a time</option>
+                        <option value="morning">Morning</option>
+                        <option value="lunch">Lunchtime</option>
+                        <option value="afternoon">Afternoon</option>
+                    </select>
+                </label>
+                <label class="form-field" for="guest-count">
+                    How many joining?
+                    <select id="guest-count" name="guests" required>
+                        <option value="">Choose a party size</option>
+                        <option value="1">Just me</option>
+                        <option value="2">2 people</option>
+                        <option value="3">3 people</option>
+                        <option value="4">4 people</option>
+                        <option value="5+">5 or more</option>
+                    </select>
+                </label>
+            </div>
+            <button class="button button-brown" type="submit">Preview your request <span aria-hidden="true">↗</span></button>
+            <p class="form-note">No request is sent or stored. Connect this form to a booking service when one is available.</p>
+            <p class="form-status" id="reservation-status" aria-live="polite"></p>
+        </form>
+        <a class="text-link menu-page-back" href="index.html">Back to the café <span aria-hidden="true">↗</span></a>
+    </main>
+</body>
+</html>
