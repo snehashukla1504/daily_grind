@@ -37,3 +37,22 @@ if (reservationForm && reservationStatus) {
         reservationStatus.textContent = "This is a front-end preview; no reservation has been sent.";
     });
 }
+
+const backToTopButton = document.querySelector(".back-to-top");
+
+if (backToTopButton) {
+    const updateBackToTopVisibility = () => {
+        const isVisible = window.scrollY > 300;
+        backToTopButton.classList.toggle("is-visible", isVisible);
+        backToTopButton.setAttribute("aria-hidden", String(!isVisible));
+        backToTopButton.tabIndex = isVisible ? 0 : -1;
+    };
+
+    window.addEventListener("scroll", updateBackToTopVisibility, { passive: true });
+    backToTopButton.addEventListener("click", () => {
+        const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        window.scrollTo({ top: 0, behavior: prefersReducedMotion ? "auto" : "smooth" });
+    });
+
+    updateBackToTopVisibility();
+}
