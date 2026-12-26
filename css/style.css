@@ -288,11 +288,14 @@ h3 {
 .button-cream {
     background: var(--paper);
     color: var(--coffee);
+    transition: none;
 }
 
 .button-cream:hover,
 .button-cream:focus-visible {
     background: #fff9e9;
+    box-shadow: none;
+    transform: none;
 }
 
 .button-brown {
