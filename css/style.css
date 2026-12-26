@@ -139,7 +139,7 @@ h3 {
     height: 51px;
     place-items: center;
     isolation: isolate;
-    color: var(--coffee);
+    color: var(--paper);
     font-size: 12px;
     font-weight: 600;
     transition: none;
@@ -156,19 +156,16 @@ h3 {
 }
 
 .bean-outline {
-    fill: var(--paper);
-    stroke: rgba(76, 48, 36, 0.24);
-    stroke-width: 1.5;
+    fill: var(--coffee);
+    stroke: var(--mustard);
+    stroke-width: 1.8;
 }
 
 .bean-groove {
     fill: none;
-    stroke: rgba(76, 48, 36, 0.56);
+    stroke: var(--mustard);
     stroke-linecap: round;
-    stroke-width: 2.8;
-    transform: translateX(185%);
-    transform-box: fill-box;
-    transform-origin: center;
+    stroke-width: 3.8;
 }
 
 .site-nav a > span {
@@ -187,8 +184,13 @@ h3 {
     fill: var(--mustard);
 }
 
-.site-nav a:focus-visible .bean-outline {
+.site-nav a:hover .bean-groove,
+.site-nav a:focus-visible .bean-groove {
     stroke: var(--coffee);
+}
+
+.site-nav a:focus-visible .bean-outline {
+    stroke: var(--paper);
     stroke-width: 3;
 }
 
@@ -1186,7 +1188,7 @@ h3 {
     }
 }
 
-@media (max-width: 800px) and (min-width: 641px) {
+@media (max-width: 800px) and (min-width: 671px) {
     .site-header,
     .menu-header {
         width: calc(100% - 32px);
@@ -1194,26 +1196,26 @@ h3 {
 
     .brand {
         gap: 6px;
-        font-size: 14px;
+        font-size: 15px;
     }
 
     .brand-sun {
-        width: 26px;
-        height: 26px;
+        width: 28px;
+        height: 28px;
     }
 
     .site-nav {
-        gap: 1px;
+        gap: 2px;
     }
 
     .site-nav a {
-        width: clamp(74px, 11vw, 88px);
-        height: 43px;
-        font-size: 9px;
+        width: clamp(80px, 12.7vw, 96px);
+        height: 48px;
+        font-size: 10px;
     }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 670px) {
     html {
         scroll-padding-top: 1rem;
     }
