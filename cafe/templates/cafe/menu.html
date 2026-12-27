@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f4eddb">
+    <title>The Menu | The Daily Grind Café</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'cafe/css/style.css' %}">
+    <script src="{% static 'cafe/js/script.js' %}" defer></script>
+</head>
+<body>
+    <header class="site-header menu-header">
+        <a class="brand" href="{% url 'home' %}" aria-label="The Daily Grind Café home">
+            <svg class="brand-sun" viewBox="0 0 40 40" aria-hidden="true">
+                <g class="sun-rays" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                    <path d="M20 2.5v4M20 33.5v4M2.5 20h4M33.5 20h4M7.6 7.6l2.8 2.8m19.2 19.2 2.8 2.8m0-25-2.8 2.8m-19.2 19.2-2.8 2.8"/>
+                </g>
+                <circle cx="20" cy="20" r="11.5" fill="currentColor"/>
+                <path d="M15.7 19.1v.2m8.6-.2v.2m-8.1 4.2c2.2 2.3 4.9 2.3 7.1 0" fill="none" stroke="#553a2d" stroke-linecap="round" stroke-width="1.7"/>
+            </svg>
+            <span>The Daily Grind <span class="brand-cafe">Café</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
+            <span></span>
+            <span></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+            <a href="{% url 'home' %}#about">
+                <svg class="bean-shape" viewBox="0 0 180 64" aria-hidden="true"><path class="bean-outline" d="M9 32C10 13 39 5 74 6c37 1 77 8 94 21 10 7 0 18-17 24-24 10-62 8-92 4C28 51 7 43 9 32Z"/><path class="bean-groove" d="M87 8C64 20 99 24 76 35 57 45 86 48 67 56"/></svg>
+                <span>About Us</span>
+            </a>
+            <a href="{% url 'home' %}#drinks">
+                <svg class="bean-shape" viewBox="0 0 180 64" aria-hidden="true"><path class="bean-outline" d="M9 32C10 13 39 5 74 6c37 1 77 8 94 21 10 7 0 18-17 24-24 10-62 8-92 4C28 51 7 43 9 32Z"/><path class="bean-groove" d="M87 8C64 20 99 24 76 35 57 45 86 48 67 56"/></svg>
+                <span>Best Drinks</span>
+            </a>
+            <a href="{% url 'menu' %}" aria-current="page">
+                <svg class="bean-shape" viewBox="0 0 180 64" aria-hidden="true"><path class="bean-outline" d="M9 32C10 13 39 5 74 6c37 1 77 8 94 21 10 7 0 18-17 24-24 10-62 8-92 4C28 51 7 43 9 32Z"/><path class="bean-groove" d="M87 8C64 20 99 24 76 35 57 45 86 48 67 56"/></svg>
+                <span>Menu</span>
+            </a>
+            <a href="{% url 'home' %}#team">
+                <svg class="bean-shape" viewBox="0 0 180 64" aria-hidden="true"><path class="bean-outline" d="M9 32C10 13 39 5 74 6c37 1 77 8 94 21 10 7 0 18-17 24-24 10-62 8-92 4C28 51 7 43 9 32Z"/><path class="bean-groove" d="M87 8C64 20 99 24 76 35 57 45 86 48 67 56"/></svg>
+                <span>Our Team</span>
+            </a>
+            <a href="{% url 'home' %}#contact">
+                <svg class="bean-shape" viewBox="0 0 180 64" aria-hidden="true"><path class="bean-outline" d="M9 32C10 13 39 5 74 6c37 1 77 8 94 21 10 7 0 18-17 24-24 10-62 8-92 4C28 51 7 43 9 32Z"/><path class="bean-groove" d="M87 8C64 20 99 24 76 35 57 45 86 48 67 56"/></svg>
+                <span>Contact</span>
+            </a>
+        </nav>
+    </header>
+
+    <main class="menu-page paper-section">
+        <div class="menu-page-intro">
+            <p class="eyebrow">Something lovely for the table</p>
+            <h1>The little menu</h1>
+            <p>Made with care, served without a hurry. A few favourites for whatever kind of day you've found yourself in.</p>
+        </div>
+        <div class="menu-list">
+            <section class="menu-category" aria-labelledby="coffee-heading">
+                <h2 id="coffee-heading">Coffee &amp; company</h2>
+                <article class="menu-entry">
+                    <h3>House Americano</h3><span class="menu-price">$3.50</span>
+                    <p>Rich espresso, warm water, no fuss.</p>
+                </article>
+                <article class="menu-entry">
+                    <h3>Cloud Nine Latte</h3><span class="menu-price">$4.25</span>
+                    <p>Silky steamed milk and a double shot.</p>
+                </article>
+                <article class="menu-entry">
+                    <h3>Little Cappuccino</h3><span class="menu-price">$4.00</span>
+                    <p>Espresso, soft foam, a dusting of cocoa.</p>
+                </article>
+                <article class="menu-entry">
+                    <h3>Slow Pour</h3><span class="menu-price">$4.50</span>
+                    <p>Today's single-origin, brewed to take its time.</p>
+                </article>
+            </section>
+            <section class="menu-category" aria-labelledby="tea-heading">
+                <h2 id="tea-heading">Tea &amp; cool things</h2>
+                <article class="menu-entry">
+                    <h3>Garden Matcha</h3><span class="menu-price">$4.75</span>
+                    <p>Earthy ceremonial matcha, softly sweet.</p>
+                </article>
+                <article class="menu-entry">
+                    <h3>Honey Chai</h3><span class="menu-price">$4.25</span>
+                    <p>Black tea, warming spices and a little honey.</p>
+                </article>
+                <article class="menu-entry">
+                    <h3>Minty Iced Tea</h3><span class="menu-price">$3.75</span>
+                    <p>House-steeped tea with mint and lemon.</p>
+                </article>
+                <article class="menu-entry">
+                    <h3>Cold Brew</h3><span class="menu-price">$4.00</span>
+                    <p>Slow-steeped overnight, poured over ice.</p>
+                </article>
+            </section>
+            <section class="menu-category" aria-labelledby="lunch-heading">
+                <h2 id="lunch-heading">A little something</h2>
+                <article class="menu-entry">
+                    <h3>Buttered Toast</h3><span class="menu-price">$4.50</span>
+                    <p>Thick-cut sourdough with seasonal jam.</p>
+                </article>
+                <article class="menu-entry">
+                    <h3>Garden Sandwich</h3><span class="menu-price">$9.50</span>
+                    <p>Greens, herbed cheese and crisp vegetables.</p>
+                </article>
+                <article class="menu-entry">
+                    <h3>Soup of the Day</h3><span class="menu-price">$8.00</span>
+                    <p>A warm bowl with bread for dipping.</p>
+                </article>
+            </section>
+            <section class="menu-category" aria-labelledby="sweet-heading">
+                <h2 id="sweet-heading">For your sweet tooth</h2>
+                <article class="menu-entry">
+                    <h3>Brown Butter Cookie</h3><span class="menu-price">$3.25</span>
+                    <p>Golden edges, soft middle, little flaky salt.</p>
+                </article>
+                <article class="menu-entry">
+                    <h3>Seasonal Slice</h3><span class="menu-price">$5.00</span>
+                    <p>A rotating bake from our kitchen.</p>
+                </article>
+                <article class="menu-entry">
+                    <h3>Morning Muffin</h3><span class="menu-price">$4.00</span>
+                    <p>Freshly baked and best while still warm.</p>
+                </article>
+            </section>
+        </div>
+        <a class="button button-brown menu-page-back" href="{% url 'home' %}">Back to the café <span aria-hidden="true">↗</span></a>
+    </main>
+    <button class="back-to-top" type="button" aria-label="Back to top" aria-hidden="true" tabindex="-1">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 12l7-7 7 7M12 5v14" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"/>
+        </svg>
+    </button>
+</body>
+</html>

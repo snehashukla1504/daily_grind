@@ -60,31 +60,34 @@ The goal is to build a complete website while understanding how its frontend, ba
 ## Project Structure
 
 ```text
-the-daily-grind-cafe/
+daily_grind/
 │
-├── assets/
-│   ├── images/
-│   └── icons/
-│
-├── css/
-│   └── style.css
-│
-├── js/
-│   ├── script.js
-│   └── menu.js
-│
-├── html/
-│   ├── index.html
-│   ├── menu.html
-│   ├── about.html
-│   ├── reservations.html
-│   └── contact.html
-│
+├── cafe/
+│   ├── templates/cafe/
+│   │   ├── index.html
+│   │   ├── menu.html
+│   │   ├── about.html
+│   │   ├── reservations.html
+│   │   └── contact.html
+│   ├── static/cafe/
+│   │   ├── css/style.css
+│   │   ├── js/script.js
+│   │   ├── js/menu.js
+│   │   └── assets/
+│   │       ├── images/
+│   │       └── icons/
+│   ├── views.py
+│   ├── urls.py
+│   ├── models.py
+│   └── admin.py
+├── config/
+├── manage.py
+├── assets/images/  # original image files retained
 ├── README.md
 └── .gitignore
 ```
 
-*The structure will evolve as Django is introduced.*
+The original image files remain in `assets/images/`; Django serves their unchanged copies from `cafe/static/cafe/assets/images/`.
 
 ## Development Roadmap
 

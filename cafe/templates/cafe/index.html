@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f4eddb">
+    <meta name="description" content="The Daily Grind Café is a little neighbourhood escape for good coffee, slow mornings and stories worth staying for.">
+    <title>The Daily Grind Café | A Little Escape</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'cafe/css/style.css' %}">
+    <script src="{% static 'cafe/js/script.js' %}" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="{% url 'home' %}" aria-label="The Daily Grind Café home">
+            <svg class="brand-sun" viewBox="0 0 40 40" aria-hidden="true">
+                <g class="sun-rays" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                    <path d="M20 2.5v4M20 33.5v4M2.5 20h4M33.5 20h4M7.6 7.6l2.8 2.8m19.2 19.2 2.8 2.8m0-25-2.8 2.8m-19.2 19.2-2.8 2.8"/>
+                </g>
+                <circle cx="20" cy="20" r="11.5" fill="currentColor"/>
+                <path d="M15.7 19.1v.2m8.6-.2v.2m-8.1 4.2c2.2 2.3 4.9 2.3 7.1 0" fill="none" stroke="#553a2d" stroke-linecap="round" stroke-width="1.7"/>
+            </svg>
+            <span>The Daily Grind <span class="brand-cafe">Café</span></span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
+            <span></span>
+            <span></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+            <a href="#about">
+                <svg class="bean-shape" viewBox="0 0 180 64" aria-hidden="true"><path class="bean-outline" d="M9 32C10 13 39 5 74 6c37 1 77 8 94 21 10 7 0 18-17 24-24 10-62 8-92 4C28 51 7 43 9 32Z"/><path class="bean-groove" d="M87 8C64 20 99 24 76 35 57 45 86 48 67 56"/></svg>
+                <span>About Us</span>
+            </a>
+            <a href="#drinks">
+                <svg class="bean-shape" viewBox="0 0 180 64" aria-hidden="true"><path class="bean-outline" d="M9 32C10 13 39 5 74 6c37 1 77 8 94 21 10 7 0 18-17 24-24 10-62 8-92 4C28 51 7 43 9 32Z"/><path class="bean-groove" d="M87 8C64 20 99 24 76 35 57 45 86 48 67 56"/></svg>
+                <span>Best Drinks</span>
+            </a>
+            <a href="{% url 'menu' %}">
+                <svg class="bean-shape" viewBox="0 0 180 64" aria-hidden="true"><path class="bean-outline" d="M9 32C10 13 39 5 74 6c37 1 77 8 94 21 10 7 0 18-17 24-24 10-62 8-92 4C28 51 7 43 9 32Z"/><path class="bean-groove" d="M87 8C64 20 99 24 76 35 57 45 86 48 67 56"/></svg>
+                <span>Menu</span>
+            </a>
+            <a href="#team">
+                <svg class="bean-shape" viewBox="0 0 180 64" aria-hidden="true"><path class="bean-outline" d="M9 32C10 13 39 5 74 6c37 1 77 8 94 21 10 7 0 18-17 24-24 10-62 8-92 4C28 51 7 43 9 32Z"/><path class="bean-groove" d="M87 8C64 20 99 24 76 35 57 45 86 48 67 56"/></svg>
+                <span>Our Team</span>
+            </a>
+            <a href="#contact">
+                <svg class="bean-shape" viewBox="0 0 180 64" aria-hidden="true"><path class="bean-outline" d="M9 32C10 13 39 5 74 6c37 1 77 8 94 21 10 7 0 18-17 24-24 10-62 8-92 4C28 51 7 43 9 32Z"/><path class="bean-groove" d="M87 8C64 20 99 24 76 35 57 45 86 48 67 56"/></svg>
+                <span>Contact</span>
+            </a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-scrim"></div>
+            <div class="hero-content">
+                <p class="hero-eyebrow">A neighbourhood kind of magic</p>
+                <h1 id="hero-title">The Daily<br>Grind Café</h1>
+                <p class="hero-tagline">Good coffee, slow mornings<br>and stories worth staying for.</p>
+                <a class="button button-cream" href="{% url 'reservations' %}">Book a table <span aria-hidden="true">↗</span></a>
+            </div>
+            <span class="hero-caption">A little escape, every day</span>
+            <svg class="hero-doodle" viewBox="0 0 110 110" aria-hidden="true">
+                <path d="M55 4v20m0 62v20M4 55h20m62 0h20M19 19l14 14m44 44 14 14m0-72L77 33M33 77 19 91" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3"/>
+                <circle cx="55" cy="55" r="24" fill="none" stroke="currentColor" stroke-width="3"/>
+                <path d="M46 53v2m18-2v2m-17 9c5 5 11 5 16 0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3"/>
+            </svg>
+        </section>
+
+        <section class="welcome paper-section" aria-labelledby="welcome-title">
+            <div class="welcome-inner">
+                <span class="section-note">A little introduction</span>
+                <div class="welcome-bubble">
+                    <span class="bubble-spark spark-one" aria-hidden="true">✳</span>
+                    <span class="bubble-spark spark-two" aria-hidden="true">✦</span>
+                    <p class="eyebrow">Your favourite little corner</p>
+                    <h2 id="welcome-title">A good cup.<br>A softer sort of day.</h2>
+                    <p>Come as you are. Stay for the second cup. There's always a familiar face, something warm from the kitchen, and a seat saved just for you.</p>
+                </div>
+                <div class="welcome-stamp" aria-hidden="true">
+                    <span>Made with</span>
+                    <strong>a little<br>extra love</strong>
+                    <svg viewBox="0 0 90 25">
+                        <path d="M5 16c13-12 25 12 38 0s25 12 42-2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"/>
+                    </svg>
+                </div>
+                <svg class="welcome-sunburst" viewBox="0 0 180 180" aria-hidden="true">
+                    <path d="M89 0 104 48 143 16 128 64 178 62 139 91 178 121 128 118 143 168 103 137 89 180 75 137 36 168 50 118 0 121 39 91 0 62 50 64 36 16 75 48Z"/>
+                </svg>
+                <span class="welcome-star" aria-hidden="true">✧</span>
+            </div>
+        </section>
+
+        <section class="about-section paper-section" id="about" aria-labelledby="about-title">
+            <div class="section-heading">
+                <span class="eyebrow">Behind the coffee</span>
+                <h2 id="about-title">A story brewed<br>with love.</h2>
+            </div>
+            <div class="about-layout">
+                <div class="brushstroke" aria-hidden="true"></div>
+                <article class="about-card">
+                    <p class="eyebrow">A place to pause</p>
+                    <h3>More than your morning coffee.</h3>
+                    <p>The Daily Grind is made for the everyday moments that deserve a little more time: catching up with an old friend, finding a new favourite, or simply watching the afternoon go by.</p>
+                    <a class="text-link" href="#team">A little more about us <span aria-hidden="true">↗</span></a>
+                </article>
+                <div class="polaroid polaroid-one">
+                    <img src="{% static 'cafe/assets/images/cafe-interior.jpg' %}" alt="A sunlit café table tucked beside leafy windows" loading="lazy">
+                    <span>A window seat kind of day</span>
+                </div>
+                <div class="polaroid polaroid-two">
+                    <img src="{% static 'cafe/assets/images/cafe-table.jpg' %}" alt="The warm, welcoming interior of a neighbourhood café" loading="lazy">
+                    <span>Stay for one more</span>
+                </div>
+                <span class="about-doodle" aria-hidden="true">✳</span>
+            </div>
+        </section>
+
+        <section class="drinks-section paper-section" id="drinks" aria-labelledby="drinks-title">
+            <div class="section-heading drinks-heading">
+                <span class="eyebrow">A few house favourites</span>
+                <h2 id="drinks-title">Made to make<br>your day.</h2>
+                <p>Thoughtful little pick-me-ups, made with good beans and a generous pour of care.</p>
+            </div>
+            <div class="drinks-grid">
+                <article class="drink-item drink-amber">
+                    <span class="drink-number">01</span>
+                    <div class="drink-art">
+                        <span class="drink-spark" aria-hidden="true">✦</span>
+                        <img src="{% static 'cafe/assets/images/drink-americano.jpg' %}" alt="A trio of freshly made coffees" loading="lazy">
+                    </div>
+                    <div class="drink-details">
+                        <h3>House Americano</h3>
+                        <p>Rich espresso, warm water, no fuss.</p>
+                        <span class="drink-price">$3.50</span>
+                    </div>
+                </article>
+                <article class="drink-item drink-rose">
+                    <span class="drink-number">02</span>
+                    <div class="drink-art">
+                        <span class="drink-spark" aria-hidden="true">✧</span>
+                        <img src="{% static 'cafe/assets/images/drink-cappuccino.jpg' %}" alt="A creamy latte with delicate heart-shaped foam art" loading="lazy">
+                    </div>
+                    <div class="drink-details">
+                        <h3>Cloud Nine Latte</h3>
+                        <p>Silky steamed milk and a double shot.</p>
+                        <span class="drink-price">$4.25</span>
+                    </div>
+                </article>
+                <article class="drink-item drink-green">
+                    <span class="drink-number">03</span>
+                    <div class="drink-art">
+                        <span class="drink-spark" aria-hidden="true">✳</span>
+                        <img src="{% static 'cafe/assets/images/drink-matcha.jpg' %}" alt="A bright green matcha latte topped with leaf-shaped foam art" loading="lazy">
+                    </div>
+                    <div class="drink-details">
+                        <h3>Garden Matcha</h3>
+                        <p>Earthy ceremonial matcha, softly sweet.</p>
+                        <span class="drink-price">$4.75</span>
+                    </div>
+                </article>
+            </div>
+            <a class="button button-brown" href="{% url 'menu' %}">See the full menu <span aria-hidden="true">↗</span></a>
+        </section>
+
+        <section class="experience-section" aria-labelledby="experience-title">
+            <div class="experience-photo">
+                <img src="{% static 'cafe/assets/images/cafe-counter.jpg' %}" alt="The café counter, ready for the morning rush" loading="lazy">
+                <span class="photo-label">Your neighbourhood nook</span>
+            </div>
+            <div class="experience-copy">
+                <span class="eyebrow">Take your time</span>
+                <h2 id="experience-title">The best part<br>is being here.</h2>
+                <p>Settle into a corner, bring the book you've been meaning to finish, or let a conversation stretch past lunch. This is your permission to slow down.</p>
+                <a class="text-link" href="#reservation">Find your favourite seat <span aria-hidden="true">↗</span></a>
+                <span class="experience-flower" aria-hidden="true">✳</span>
+            </div>
+        </section>
+
+        <section class="team-section paper-section" id="team" aria-labelledby="team-title">
+            <div class="team-copy">
+                <span class="eyebrow">The hands behind your cup</span>
+                <h2 id="team-title">Good people.<br>Good coffee.</h2>
+                <p>Our little crew believes the small things are the big things: remembering your usual, getting the foam just right, and making room for one more at the table.</p>
+                <a class="text-link" href="#about">Get to know our story <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="team-note">
+                <svg viewBox="0 0 200 200" aria-hidden="true">
+                    <path d="M103 10c10 26 28 33 47 21-5 23 5 38 31 42-21 15-24 34-10 54-26-2-41 10-43 36-19-18-39-18-58 0-3-26-17-38-43-36 13-21 10-39-11-54 26-4 36-19 31-42 20 12 37 5 48-21Z" fill="none" stroke="currentColor" stroke-width="2.5"/>
+                    <path d="M78 92c10-10 27-10 39 0m-39 18c10 10 27 10 39 0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.5"/>
+                    <circle cx="87" cy="84" r="2.5" fill="currentColor"/>
+                    <circle cx="109" cy="84" r="2.5" fill="currentColor"/>
+                </svg>
+                <p>Come in a stranger,<br>leave a regular.</p>
+                <span>That's the daily grind.</span>
+            </div>
+        </section>
+
+        <section class="reservation-section" id="reservation" aria-labelledby="reservation-title">
+            <div class="reservation-decoration" aria-hidden="true">✳</div>
+            <span class="eyebrow">Save a little room</span>
+            <h2 id="reservation-title">There's always room<br>for one more.</h2>
+            <p>Bring your favourite people. We'll save you a table.</p>
+            <a class="button button-cream" href="{% url 'reservations' %}">Book a table <span aria-hidden="true">↗</span></a>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="contact">
+        <a class="brand footer-brand" href="{% url 'home' %}">
+            <svg class="brand-sun" viewBox="0 0 40 40" aria-hidden="true">
+                <g class="sun-rays" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                    <path d="M20 2.5v4M20 33.5v4M2.5 20h4M33.5 20h4M7.6 7.6l2.8 2.8m19.2 19.2 2.8 2.8m0-25-2.8 2.8m-19.2 19.2-2.8 2.8"/>
+                </g>
+                <circle cx="20" cy="20" r="11.5" fill="currentColor"/>
+                <path d="M15.7 19.1v.2m8.6-.2v.2m-8.1 4.2c2.2 2.3 4.9 2.3 7.1 0" fill="none" stroke="#553a2d" stroke-linecap="round" stroke-width="1.7"/>
+            </svg>
+            <span>The Daily Grind <span class="brand-cafe">Café</span></span>
+        </a>
+        <p class="footer-note">A little escape in the middle of everyday life.</p>
+        <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="#about">Our story</a>
+            <a href="{% url 'menu' %}">Menu</a>
+            <a href="{% url 'reservations' %}">Book a table</a>
+        </nav>
+        <p class="copyright">© 2026 The Daily Grind Café. A little neighbourhood kind of magic.</p>
+    </footer>
+    <button class="back-to-top" type="button" aria-label="Back to top" aria-hidden="true" tabindex="-1">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 12l7-7 7 7M12 5v14" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2"/>
+        </svg>
+    </button>
+</body>
+</html>
