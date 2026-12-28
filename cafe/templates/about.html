@@ -1,11 +1,12 @@
 <!DOCTYPE html>
+{% load static %}
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Us | The Daily Grind Café</title>
-    <link rel="stylesheet" href="../css/style.css">
-    <script src="../js/script.js" defer></script>
+    <link rel="stylesheet" href="{% static 'cafe/css/style.css' %}">
+    <script src="{% static 'cafe/js/script.js' %}" defer></script>
 </head>
 <body>
     <button class="back-to-top" type="button" aria-label="Back to top" aria-hidden="true" tabindex="-1">
