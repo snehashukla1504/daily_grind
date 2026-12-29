@@ -18,7 +18,11 @@ class CafePageTests(TestCase):
                 response = self.client.get(reverse(route_name))
                 self.assertEqual(response.status_code, 200)
                 self.assertTemplateUsed(response, f'cafe/{page_name}')
+                self.assertTemplateUsed(response, 'cafe/base.html')
                 self.assertContains(response, 'href="/static/cafe/css/style.css"')
+                self.assertContains(response, 'src="/static/cafe/js/script.js"')
+                self.assertContains(response, 'id="site-nav"')
+                self.assertContains(response, 'class="site-footer"')
 
     def test_frontend_assets_are_discoverable(self):
         assets = [
